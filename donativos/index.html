@@ -299,6 +299,63 @@
         .final p { max-width: 34rem; margin: 1.5rem auto 2rem; color: rgba(255,255,255,.85); font-size: 1.05rem; text-wrap: balance; }
         .final-ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
 
+        /* ---------- IBERO para siempre: campaña y cifras ---------- */
+        .siempre { padding-top: 0; }
+        .siempre .titulo { margin: 1rem 0 1.25rem; }
+        .cifras { list-style: none; display: grid; gap: 1.75rem; margin-top: 3rem; }
+        .cifra { border-top: 3px solid var(--rojo); padding-top: 1.1rem; }
+        .cifra b { display: block; font-size: clamp(3rem, 12vw, 4.6rem); font-weight: 300; line-height: 1; letter-spacing: -.04em; color: var(--rojo); }
+        .cifra span { display: block; margin-top: .6rem; color: var(--gris); max-width: 20rem; text-wrap: balance; }
+
+        /* ---------- Historias detrás de una beca ---------- */
+        .historias .titulo { margin: 1rem 0 1.1rem; }
+        .casos { display: grid; gap: 1rem; margin-top: 2.5rem; }
+        .caso { background: var(--crema); border-radius: var(--radio); padding: 1.8rem 1.6rem; border-top: 3px solid var(--rojo); }
+        .caso-datos { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.1rem; }
+        .caso-datos span { font-size: .78rem; font-weight: 700; letter-spacing: .04em; padding: .35rem .8rem; border-radius: 999px; background: var(--blanco); color: var(--rojo); }
+        .caso h3 { font-size: 1.45rem; font-weight: 300; letter-spacing: -.02em; line-height: 1.2; color: var(--negro); margin-bottom: .6rem; }
+        .caso p { color: var(--gris); }
+        .caso .caso-meta { margin-top: 1.1rem; padding-top: 1rem; border-top: 1px solid rgba(28,0,9,.1); color: var(--negro); font-style: italic; }
+        .historias-cierre { display: grid; gap: 1.75rem; margin-top: 3rem; }
+        .historias-cierre h3 { font-size: 1.45rem; font-weight: 300; letter-spacing: -.02em; line-height: 1.2; color: var(--negro); margin-bottom: .5rem; }
+        .historias-cierre p { color: var(--gris); max-width: 34rem; text-wrap: balance; }
+
+        /* ---------- Donativo permanente ---------- */
+        .permanente { background: var(--rojo); color: var(--blanco); }
+        .permanente .eyebrow, .permanente .titulo, .permanente .titulo em { color: var(--blanco); }
+        .permanente .titulo { margin: 1rem 0 1.1rem; }
+        .permanente .bajada { color: rgba(255,255,255,.88); }
+        .montos { list-style: none; display: grid; gap: 1rem; margin-top: 2.5rem; }
+        .monto { border: 1px solid rgba(255,255,255,.35); border-radius: var(--radio); padding: 1.8rem 1.6rem; background: rgba(255,255,255,.06); }
+        .monto b { display: block; font-size: clamp(2.8rem, 10vw, 4rem); font-weight: 300; line-height: 1; letter-spacing: -.04em; }
+        .monto b small { font-size: 1rem; font-weight: 600; letter-spacing: 0; margin-left: .35rem; }
+        .monto > span { display: block; margin-top: .6rem; color: rgba(255,255,255,.85); }
+        .frecuencias { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem; }
+        .frecuencias span { border: 1px solid rgba(255,255,255,.45); border-radius: 999px; padding: .45rem 1rem; font-weight: 600; font-size: .9rem; }
+        .permanente-ctas { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.5rem; }
+
+        /* ---------- Beneficios ---------- */
+        .beneficios { background: var(--crema); }
+        .beneficios .titulo { margin: 1rem 0 1.1rem; }
+        .beneficios-lista { list-style: none; display: grid; gap: 1rem; margin-top: 2.5rem; }
+        .beneficio { background: var(--blanco); border-radius: var(--radio); padding: 1.8rem 1.6rem; }
+        .beneficio svg { width: 34px; height: 34px; fill: none; stroke: var(--rojo); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+        .beneficio h3 { font-size: 1.4rem; font-weight: 300; letter-spacing: -.02em; line-height: 1.2; color: var(--negro); margin: 1rem 0 .5rem; }
+        .beneficio p { color: var(--gris); text-wrap: balance; }
+        .beneficio a { color: var(--rojo); font-weight: 600; text-underline-offset: 3px; }
+
+        @media (min-width: 700px) {
+            .cifras { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+            .casos, .montos, .historias-cierre { grid-template-columns: 1fr 1fr; }
+            .historias-cierre { gap: 3rem; }
+        }
+        @media (min-width: 960px) {
+            .beneficios-lista { grid-template-columns: repeat(3, 1fr); }
+        }
+        @media (max-width: 599px) {
+            .permanente-ctas .btn { width: 100%; }
+        }
+
         /* ---------- Footer ---------- */
         footer { background: var(--rojo-tinta); color: rgba(255,255,255,.75); padding: 3rem 0 6rem; font-size: .92rem; border-top: 1px solid rgba(255,255,255,.1); }
         .footer-in { display: grid; grid-template-columns: 1fr; gap: 1.75rem; }
@@ -431,6 +488,20 @@
             </div>
         </section>
 
+        <!-- ================= IBERO PARA SIEMPRE ================= -->
+        <section class="seccion siempre" id="ibero-para-siempre">
+            <div class="wrap">
+                <span class="eyebrow revela">Campaña Egresados · Donantes permanentes</span>
+                <h2 class="titulo revela" style="--d:.08s">IBERO <em>para siempre.</em></h2>
+                <p class="bajada revela" style="--d:.16s">Convierte el orgullo de ser IBERO en un compromiso mensual para apoyar becas. Sé parte del movimiento más grande de generosidad.</p>
+                <ul class="cifras">
+                    <li class="cifra revela" style="--d:.1s"><b>70%</b><span>de las y los alumnos de IBERO Tijuana cuenta con una beca.</span></li>
+                    <li class="cifra revela" style="--d:.2s"><b>10.7%</b><span>de quienes abandonan sus estudios lo hace por motivos económicos.</span></li>
+                    <li class="cifra revela" style="--d:.3s"><b>92%</b><span>de nuestros becados se titula.</span></li>
+                </ul>
+            </div>
+        </section>
+
         <!-- ================= A DÓNDE VA TU DONATIVO ================= -->
         <section class="seccion destino" id="destino">
             <div class="wrap destino-rejilla">
@@ -447,6 +518,55 @@
                         <li class="revela" style="--d:0.26s"><div><b>Con un proceso responsable</b><span>El Comité de Becas analiza cada Solicitud de Apoyo y determina si se otorga la beca y en qué porcentaje.</span></div></li>
                         <li class="revela" style="--d:0.34s"><div><b>Para su formación</b><span>El apoyo se aplica al pago de colegiaturas, para que el estudiante pueda enfocarse en estudiar.</span></div></li>
                     </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= HISTORIAS ================= -->
+        <section class="seccion historias" id="historias">
+            <div class="wrap">
+                <span class="eyebrow revela">Historias detrás de una beca</span>
+                <h2 class="titulo revela" style="--d:.08s">Talento que <em>no se rinde.</em></h2>
+                <p class="bajada revela" style="--d:.16s">Casos de estudiantes de IBERO Tijuana en situación de vulnerabilidad económica.</p>
+                <div class="casos">
+                    <article class="caso revela" style="--d:.1s">
+                        <div class="caso-datos"><span>2º semestre · Medicina</span><span>Beca Impulso-Magis 25%</span><span>Promedio 9.7</span></div>
+                        <h3>Estudiante de Medicina</h3>
+                        <p>Trabaja con un ingreso bajo, al igual que sus padres, y hace un gran esfuerzo por continuar con la carrera. Detectamos un riesgo alto de que abandone sus estudios.</p>
+                        <p class="caso-meta">Su mayor aspiración es concluir sus estudios de Medicina.</p>
+                    </article>
+                    <article class="caso revela" style="--d:.2s">
+                        <div class="caso-datos"><span>1er semestre · Medicina</span><span>Beca Impulso-Magis 50%</span><span>Promedio 9.6</span></div>
+                        <h3>Alumna de Medicina</h3>
+                        <p>Sus padres tienen ingresos muy bajos y la familia está haciendo un gran esfuerzo para cubrir las colegiaturas.</p>
+                        <p class="caso-meta">Su gran meta es convertirse en la mejor médica.</p>
+                    </article>
+                </div>
+                <div class="historias-cierre">
+                    <div class="revela">
+                        <h3>Alumnos becados egresados con excelencia</h3>
+                        <p>Contar con el apoyo de una beca motiva a las y los estudiantes a esforzarse para lograr mejores resultados.</p>
+                    </div>
+                    <div class="revela" style="--d:.1s">
+                        <p>Estamos muy satisfechos de lo que hemos logrado a través de los diferentes proyectos de educación e innovación social, así como del éxito de nuestros becarios. Con tu ayuda y sus deseos de superación, impulsaremos la movilidad social en México.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= DONATIVO PERMANENTE ================= -->
+        <section class="seccion permanente" id="donativo-permanente">
+            <div class="wrap">
+                <span class="eyebrow revela">Donativo permanente</span>
+                <h2 class="titulo revela" style="--d:.08s">Transforma su vida <em>para siempre.</em></h2>
+                <p class="bajada revela" style="--d:.16s">Dona hoy y transforma la vida de estudiantes de IBERO Tijuana para siempre. Elige tu donativo permanente y la frecuencia que prefieras, a través del portal de IBERO Tijuana.</p>
+                <ul class="montos">
+                    <li class="monto revela" style="--d:.1s"><b>$500<small>MXN</small></b><span>Mensual, semestral o anual.</span></li>
+                    <li class="monto revela" style="--d:.2s"><b>$1,000<small>MXN</small></b><span>Mensual, semestral o anual.</span></li>
+                </ul>
+                <div class="frecuencias revela" style="--d:.25s" aria-label="Frecuencias disponibles"><span>Mensual</span><span>Semestral</span><span>Anual</span></div>
+                <div class="permanente-ctas revela" style="--d:.3s">
+                    <a href="https://enlinea.tij.ibero.mx/sit/SitActividadesEsp2.cfm" class="btn btn-blanco donar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.3A4.2 4.2 0 0 1 12 7.6a4.2 4.2 0 0 1 7.5 2.6c0 5.7-7.5 10.3-7.5 10.3Z"/></svg>Quiero ser donante permanente</a>
                 </div>
             </div>
         </section>
@@ -479,6 +599,31 @@
                 <div class="como-ctas revela">
                     <a href="https://enlinea.tij.ibero.mx/sit/SitActividadesEsp2.cfm" class="btn btn-rojo donar">Donar ahora <span class="flecha" aria-hidden="true">→</span></a>
                 </div>
+            </div>
+        </section>
+
+        <!-- ================= BENEFICIOS ================= -->
+        <section class="seccion beneficios" id="beneficios">
+            <div class="wrap">
+                <span class="eyebrow revela">Beneficios</span>
+                <h2 class="titulo revela" style="--d:.08s">Lo que recibes <em>al donar.</em></h2>
+                <ul class="beneficios-lista">
+                    <li class="beneficio revela" style="--d:.1s">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>
+                        <h3>Recibo 100% deducible</h3>
+                        <p>Recibo de donativo 100% deducible. <a href="#facturacion">Cómo solicitarlo</a></p>
+                    </li>
+                    <li class="beneficio revela" style="--d:.2s">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.3A4.2 4.2 0 0 1 12 7.6a4.2 4.2 0 0 1 7.5 2.6c0 5.7-7.5 10.3-7.5 10.3Z"/></svg>
+                        <h3>Sentido de pertenencia</h3>
+                        <p>A la institución que te dio las herramientas para crecer.</p>
+                    </li>
+                    <li class="beneficio revela" style="--d:.3s">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 15l4-4 3 3 5-6"/><path d="M15 8h3v3"/></svg>
+                        <h3>Retorno a largo plazo</h3>
+                        <p>El 92% de nuestros becados se titula. Donar a IBERO Tijuana tiene la mejor tasa de retorno social en la frontera.</p>
+                    </li>
+                </ul>
             </div>
         </section>
 
@@ -669,7 +814,7 @@
     var header = $('header'), progreso = $('progreso'), heroImg = $('hero-img'), finalImg = $('final-img');
     var hero = document.querySelector('.hero'), final = $('final');
     var barra = $('barra-movil');
-    var botonesPropios = todos('.hero-ctas, .como-ctas, .facturacion-ctas, .contacto-tarjeta .btn');
+    var botonesPropios = todos('.hero-ctas, .permanente-ctas, .como-ctas, .facturacion-ctas, .contacto-tarjeta .btn');
     var pendiente = false;
     function alDesplazar() {
         pendiente = false;
