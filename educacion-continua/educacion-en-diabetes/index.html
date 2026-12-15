@@ -55,7 +55,7 @@
     <!-- End Spotify Pixel -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Diplomado Internacional de Educación en Diabetes | Educación Continua IBERO Tijuana</title>
-    <meta name="description" content="Diplomado Internacional de Educación en Diabetes de IBERO Tijuana con el CONED: 9 módulos, 80 horas, en línea. Bases clínicas, autocuidado, alimentación, cambio conductual y diseño de experiencias educativas.">
+    <meta name="description" content="Diplomado Internacional de Educación en Diabetes de IBERO Tijuana: 9 módulos, 80 horas, en línea. Bases clínicas, autocuidado, alimentación, cambio conductual y diseño de experiencias educativas.">
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
     <link rel="icon" type="image/png" sizes="48x48" href="../../favicon-48.png">
     <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
@@ -501,21 +501,19 @@
             .inversion-rejilla { grid-template-columns: 1fr 1fr; }
             .inversion .titulo { font-size: clamp(2.1rem, 4.2vw, 3.3rem); }
         }
-        /* ---------- En colaboración con ---------- */
-        .alianza { background: var(--crema); }
-        .alianza-rejilla { display: grid; gap: 2.5rem; align-items: center; }
-        .alianza-logo { background: var(--blanco); border: 1px solid var(--borde); border-radius: var(--radio); aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; padding: clamp(2rem, 6vw, 3.5rem); box-shadow: 0 24px 60px -30px rgba(28,0,9,.25); }
-        .alianza-logo img { max-height: 210px; max-width: 100%; width: auto; height: auto; object-fit: contain; }
-        .alianza-nombre { font-size: clamp(1.5rem, 4vw, 2.1rem); line-height: 1.15; font-weight: 300; letter-spacing: -.02em; color: var(--negro); text-align: center; text-wrap: balance; }
-        .alianza .titulo { margin: 1rem 0 1.25rem; }
-        .alianza-desc { color: var(--gris); max-width: 38rem; text-wrap: balance; }
+        /* ---------- Al terminar el diplomado ---------- */
+        .egreso { background: var(--crema); }
+        .egreso-rejilla { display: grid; gap: 2.5rem; align-items: center; }
+        .egreso-foto { aspect-ratio: 4 / 4.4; box-shadow: 0 24px 60px -30px rgba(28,0,9,.35); }
+        .egreso .titulo { margin: 1rem 0 1.25rem; }
+        .egreso-desc { color: var(--gris); max-width: 38rem; text-wrap: balance; }
         .beneficios { list-style: none; margin-top: 2rem; display: grid; gap: 1.1rem; }
         .beneficios li { display: flex; gap: .9rem; align-items: flex-start; }
         .beneficios svg { width: 26px; height: 26px; flex: none; margin-top: .1rem; fill: none; stroke: var(--rojo); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
         .beneficios b { display: block; color: var(--negro); font-weight: 600; }
         .beneficios span { color: var(--gris); text-wrap: balance; }
         @media (min-width: 960px) {
-            .alianza-rejilla { grid-template-columns: 5fr 7fr; gap: 5.5rem; }
+            .egreso-rejilla { grid-template-columns: 5fr 7fr; gap: 5.5rem; }
         }
     </style>
 </head>
@@ -681,18 +679,19 @@
         <!-- DOCENTES: sin profesores confirmados en la app de EduCon (pendientes 23 nov 2026).
              Se vuelve a poner la seccion cuando EduCon confirme la planta docente. -->
 
-        <!-- ================= EN COLABORACIÓN CON ================= -->
-        <section class="seccion alianza" id="colaboracion">
-            <div class="wrap alianza-rejilla">
-                <div class="alianza-logo revela"><img loading="lazy" src="../assets/logos/coned.png" alt="Consejo Nacional de Educadores en Diabetes (CONED)"></div>
+        <!-- ================= AL TERMINAR EL DIPLOMADO ================= -->
+        <section class="seccion egreso" id="al-terminar">
+            <div class="wrap egreso-rejilla">
+                <div class="foto cortina egreso-foto"><img loading="lazy" src="https://images.unsplash.com/photo-1631558556874-1d127211f574?auto=format&fit=crop&w=1100&q=70" alt="Médica atendiendo a una paciente en consulta"></div>
                 <div>
-                    <span class="eyebrow revela">En colaboración con</span>
-                    <h2 class="titulo revela" style="--d:.08s">Un diplomado con <em>el CONED.</em></h2>
-                    <p class="alianza-desc revela" style="--d:.14s">El Consejo Nacional de Educadores en Diabetes reúne a profesionales dedicados a la educación en diabetes en México. Su colaboración alinea el diplomado con la práctica de quienes educan a pacientes en el país.</p>
+                    <span class="eyebrow revela">Al terminar el diplomado</span>
+                    <h2 class="titulo revela" style="--d:.08s">Lo que vas a <em>poder hacer.</em></h2>
+                    <p class="egreso-desc revela" style="--d:.14s">Sales con herramientas para educar a tus pacientes desde la primera consulta, y con un proyecto educativo listo para llevar a tu práctica.</p>
                     <ul class="beneficios">
-                        <li class="revela" style="--d:0.10s"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m7.8 12.3 2.8 2.8 5.6-5.9"/></svg><div><b>Práctica de educadores</b><span>Contenidos alineados con el trabajo diario de los educadores en diabetes.</span></div></li>
-                        <li class="revela" style="--d:0.18s"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m7.8 12.3 2.8 2.8 5.6-5.9"/></svg><div><b>Comunidad nacional</b><span>Te vinculas con una red de profesionales de la educación en diabetes.</span></div></li>
-                        <li class="revela" style="--d:0.26s"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m7.8 12.3 2.8 2.8 5.6-5.9"/></svg><div><b>Programa internacional</b><span>Un diplomado internacional, en línea.</span></div></li>
+                        <li class="revela" style="--d:0.10s"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m7.8 12.3 2.8 2.8 5.6-5.9"/></svg><div><b>Educar con fundamento clínico</b><span>Explicar a cada paciente su tipo de diabetes, su tratamiento y sus metas de control.</span></div></li>
+                        <li class="revela" style="--d:0.18s"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m7.8 12.3 2.8 2.8 5.6-5.9"/></svg><div><b>Enseñar autocuidado y monitoreo</b><span>Guiar al paciente para medir su glucosa, interpretar sus resultados y saber cuándo pedir ayuda.</span></div></li>
+                        <li class="revela" style="--d:0.26s"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m7.8 12.3 2.8 2.8 5.6-5.9"/></svg><div><b>Acompañar el cambio de hábitos</b><span>Usar técnicas de comunicación y cambio conductual para que el paciente sostenga su plan.</span></div></li>
+                        <li class="revela" style="--d:0.34s"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m7.8 12.3 2.8 2.8 5.6-5.9"/></svg><div><b>Diseñar tus propias sesiones educativas</b><span>Crear sesiones y materiales para consulta individual o en grupo, adaptados a cada paciente.</span></div></li>
                     </ul>
                 </div>
             </div>
@@ -750,7 +749,7 @@
                         <a href="https://www.educon.iberotijuana.edu.mx/registro_educon" class="btn btn-rojo">Iniciar mi registro <span class="flecha" aria-hidden="true">→</span></a>
                         <a href="#" class="btn btn-tinta wa"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icono-wa"/></svg>Resolver mis dudas</a>
                     </div>
-                    <p class="nota-precios revela" style="--d:.34s">En colaboración con el CONED. Precios en pesos mexicanos.</p>
+                    <p class="nota-precios revela" style="--d:.34s">Precios en pesos mexicanos.</p>
                 </div>
             </div>
         </section>
